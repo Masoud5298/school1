@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آرشیو هوشمند دانش‌آموزان مدرسه</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body style="font-family:Tahoma; text-align:center; padding:40px;">
+  <h1>🎓 آرشیو هوشمند دانش‌آموزان مدرسه</h1>
+  <p>این نسخه تحت وب و قابل نصب روی موبایل است.</p>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
+</body>
+</html>
